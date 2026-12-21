@@ -35,7 +35,13 @@
         <h2>Embedded & Instrumentation Engineer</h2>
         <p class="hero-summary">I develop embedded firmware and integrate hardware for real-time instrumentation systems — from sensor interfaces and control systems to debugging, calibration and validation.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="assets/Prajwal_J_Gautham_CV.pdf" target="_blank" rel="noopener">View résumé <span>↗</span></a>
+          <details class="resume-dropdown">
+            <summary class="button button-primary">View Resume <span>⌄</span></summary>
+            <div class="resume-options">
+              <a href="assets/Prajwal_J_Gautham_CV.pdf" target="_blank" rel="noopener">General / Instrumentation <span>↗</span></a>
+              <a href="assets/PrajwalJGauthamEMB.pdf" target="_blank" rel="noopener">Embedded Systems <span>↗</span></a>
+            </div>
+          </details>
           <a class="button button-secondary" href="#projects">Explore projects <span>↓</span></a>
         </div>
         <div class="hero-links">
@@ -119,30 +125,36 @@
 
     <section class="section section-alt" id="projects">
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects</h2><p class="section-note">Selected engineering projects focused on embedded control, real-time systems and instrumentation.</p></div>
+        <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects</h2><p class="section-note">Selected work across embedded control, real-time systems, IoT and digital VLSI design.</p></div>
         <div class="projects-grid">
-          <article class="project-card project-featured">
+          <article class="project-card project-featured project-card-link" data-repo="https://github.com/PJG05/ESP32-Peltier-PCR-Thermal-Cycler" tabindex="0" role="link" aria-label="Open PCR Thermal Cycler GitHub repository">
             <div class="project-meta"><span>01 / EMBEDDED CONTROL</span><span>2026 — PRESENT</span></div>
-            <h3>Cost-Efficient Automated PCR Thermal Cycler</h3>
+            <h3><a class="project-title-link" href="https://github.com/PJG05/ESP32-Peltier-PCR-Thermal-Cycler" target="_blank" rel="noopener">Cost-Efficient Automated PCR Thermal Cycler <span aria-hidden="true">↗</span></a></h3>
             <p>Developed modular ESP32 firmware for automated PCR cycling, with FSM-based temperature sequencing and ramp/hold control. Integrated PT1000–MAX31865 SPI sensing with PID-based bidirectional TEC control through an IBT-4 motor driver.</p>
             <p>Implemented independent temperature telemetry, buffered SD-card logging and Wi-Fi communication; developed a Flutter application for protocol configuration, run control and live monitoring.</p>
             <div class="tags"><span>ESP32</span><span>C/C++</span><span>PID</span><span>MAX31865</span><span>Flutter</span></div>
           </article>
-          <article class="project-card">
+          <article class="project-card project-card-link" data-repo="https://github.com/PJG05/Multi-Sensor-data-logging-and-display-on-a-gui" tabindex="0" role="link" aria-label="Open Multi-Sensor Telemetry GitHub repository">
             <div class="project-meta"><span>02 / REAL-TIME SYSTEMS</span><span>2025</span></div>
-            <h3>Multi-Sensor Real-Time Embedded Telemetry</h3>
+            <h3><a class="project-title-link" href="https://github.com/PJG05/Multi-Sensor-data-logging-and-display-on-a-gui" target="_blank" rel="noopener">Multi-Sensor Real-Time Embedded Telemetry <span aria-hidden="true">↗</span></a></h3>
             <p>Built a FreeRTOS-based STM32 telemetry system integrating MPU6050, MAX30102 and BMP280 sensors. Implemented periodic task scheduling and inter-task communication using queues.</p>
             <p>Developed a Python Tkinter GUI with real-time artificial-horizon visualisation.</p>
             <div class="tags"><span>STM32</span><span>FreeRTOS</span><span>C</span><span>I²C / SPI / UART</span><span>Python</span></div>
           </article>
-          <article class="project-card">
+          <article class="project-card project-card-link" data-repo="https://github.com/PJG05/IoT-Based-Real-Time-Air-Quality-Monitoring-System-using-Raspberry-Pi-and-Firebase" tabindex="0" role="link" aria-label="Open Air Quality Monitoring GitHub repository">
             <div class="project-meta"><span>03 / IOT & DATA ACQUISITION</span><span>2025</span></div>
-            <h3>IoT-Based Real-Time Air Quality Monitoring</h3>
+            <h3><a class="project-title-link" href="https://github.com/PJG05/IoT-Based-Real-Time-Air-Quality-Monitoring-System-using-Raspberry-Pi-and-Firebase" target="_blank" rel="noopener">IoT-Based Real-Time Air Quality Monitoring <span aria-hidden="true">↗</span></a></h3>
             <p>Built a Raspberry Pi monitoring system interfacing MQ-9 and MQ-135 gas sensors through an SPI-connected MCP3008 ADC. Implemented sensor-data processing, threshold-based classification, local LCD display and Firebase Realtime Database integration.</p>
             <div class="tags"><span>Raspberry Pi</span><span>Python</span><span>MCP3008</span><span>MQ Sensors</span><span>Firebase</span></div>
           </article>
+          <article class="project-card project-featured project-card-link" data-repo="https://github.com/PJG05/Area-and-Speed-Efficient-RBLWE-Instruction-Set-Accelerator-for-Cryptography" tabindex="0" role="link" aria-label="Open RBLWE Instruction-Set Accelerator GitHub repository">
+            <div class="project-meta"><span>04 / DIGITAL DESIGN & VLSI</span><span>2026 · FINAL-YEAR PROJECT</span></div>
+            <h3><a class="project-title-link" href="https://github.com/PJG05/Area-and-Speed-Efficient-RBLWE-Instruction-Set-Accelerator-for-Cryptography" target="_blank" rel="noopener">Area- and Speed-Efficient RBLWE Instruction-Set Accelerator <span aria-hidden="true">↗</span></a></h3>
+            <p>Designed an instruction-set-based RTL accelerator for Ring Binary Learning With Errors (RBLWE) cryptographic operations, supporting polynomial multiplication, polynomial addition, binary addition and error sampling.</p>
+            <p>Implemented a constant-time negacyclic polynomial multiplier, an FSM-controlled datapath and NLFSR-based error sampling. Developed a self-checking SystemVerilog testbench to verify the supported operations.</p>
+            <div class="tags"><span>Verilog</span><span>SystemVerilog</span><span>RTL Design</span><span>Digital Design</span><span>Cadence Genus</span></div>
+          </article>
         </div>
-        <p class="repo-note">Project source-code links can be added as the corresponding repositories are published.</p>
       </div>
     </section>
 
