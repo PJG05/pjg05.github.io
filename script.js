@@ -1,41 +1,31 @@
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
+const menuButton = document.querySelector(".menu-button");
+const navItems = document.querySelector(".nav-items");
 
-if (menuToggle && navLinks) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
+if (menuButton && navItems) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navItems.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.innerHTML = isOpen ? 'CLOSE <span>×</span>' : 'MENU <span>＋</span>';
   });
 
-  navLinks.querySelectorAll("a").forEach((link) => {
+  navItems.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
+      navItems.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.innerHTML = 'MENU <span>＋</span>';
     });
   });
 }
 
-const yearElement = document.getElementById("year");
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
+
+const resumeMenu = document.querySelector(".resume-menu");
+if (resumeMenu) {
+  document.addEventListener("click", (event) => {
+    if (!resumeMenu.contains(event.target)) resumeMenu.removeAttribute("open");
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") resumeMenu.removeAttribute("open");
+  });
 }
-
-// Open each project's GitHub repository when its card is clicked or keyboard-activated.
-document.querySelectorAll(".project-card-link[data-repo]").forEach((card) => {
-  const openRepository = () => {
-    window.open(card.dataset.repo, "_blank", "noopener,noreferrer");
-  };
-
-  card.addEventListener("click", (event) => {
-    if (!event.target.closest("a")) {
-      openRepository();
-    }
-  });
-
-  card.addEventListener("keydown", (event) => {
-    if ((event.key === "Enter" || event.key === " ") && !event.target.closest("a")) {
-      event.preventDefault();
-      openRepository();
-    }
-  });
-});
